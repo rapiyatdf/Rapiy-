@@ -1,0 +1,10 @@
+{
+  "name": "Rapiyá",
+  "short_name": "Rapiyá",
+  "start_url": "/Rapiy-/",
+  "scope": "/Rapiy-/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ff6a00",
+  "description": "Rapiyá - Delivery en Tierra del Fuego"
+}
